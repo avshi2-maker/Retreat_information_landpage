@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="format-detection" content="telephone=no">
+    <title>Dr. Roni Sapir - Holistic Wellness & Sri Lanka Retreat 2026</title>
+    <meta name="description" content="Join Dr. Roni Sapir's exclusive Sri Lanka wellness retreat January 14-24, 2026. TCM, acupuncture, yoga, meditation at Welikande Estate.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: rgba(0,0,0,0);
+            -webkit-touch-callout: none;
+        }
+
+        html {
+            -webkit-text-size-adjust: 100%;
+            -ms-text-size-adjust: 100%;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 15px;
+            direction: ltr;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        body[dir="rtl"] {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+            text-align: right;
+        }
+
+        body[dir="rtl"] * {
+            text-align: right;
+            direction: rtl;
+        }
+
+        body[dir="rtl"] .modal h2,
+        body[dir="rtl"] .modal h3,
+        body[dir="rtl"] .modal p,
+        body[dir="rtl"] .modal li {
+            text-align: right;
+            direction: rtl;
+        }
+
+        body.modal-open {
+            overflow: hidden;
+            position: fixed;
+            width: 100%;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 25px;
+            position: relative;
+            padding-top: 40px;
+        }
+
+        .lang-switcher {
+            position: absolute;
+            top: 0;
+            right: 0;
+            background: rgba(255,255,255,0.25);
+            padding: 10px 18px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 15px;
+            font-weight: bold;
+            transition: background 0.2s;
+            user-select: none;
+            -webkit-user-select: none;
+            touch-action: manipulation;
+        }
+
+        body[dir="rtl"] .lang-switcher {
+            right: auto;
+            left: 0;
+        }
+
+        .lang-switcher:active {
+            background: rgba(255,255,255,0.4);
+        }
+
+        .header h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header p {
+            font-size: 1em;
+            opacity: 0.95;
+            line-height: 1.4;
+        }
+
+        .button-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .info-button {
+            background: white;
+            border: none;
+            border-radius: 15px;
+            padding: 25px 18px;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            position: relative;
+            overflow: hidden;
+            touch-action: manipulation;
+            user-select: none;
+            -webkit-user-select: none;
+            transition: transform 0.1s, box-shadow 0.1s;
+        }
+
+        .info-button:active {
+            transform: scale(0.98);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+
+        .button-icon {
+            font-size: 2.5em;
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .button-title {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 6px;
+            text-align: center;
+        }
+
+        .button-subtitle {
+            font-size: 0.9em;
+            color: #666;
+            text-align: center;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.75);
+            z-index: 9999;
+            overflow-y: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .modal-content {
+            background: white;
+            margin: 20px auto;
+            padding: 30px 20px;
+            border-radius: 15px;
+            max-width: 90%;
+            width: 600px;
+            position: relative;
+            animation: modalSlide 0.2s ease-out;
+        }
+
+        @keyframes modalSlide {
+            from {
+                transform: translateY(30px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 28px;
+            cursor: pointer;
+            color: #666;
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            transition: background 0.2s;
+            touch-action: manipulation;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+
+        body[dir="rtl"] .close-btn {
+            right: auto;
+            left: 15px;
+        }
+
+        .close-btn:active {
+            background: rgba(0,0,0,0.1);
+        }
+
+        .modal h2 {
+            color: #667eea;
+            margin-bottom: 18px;
+            font-size: 1.6em;
+        }
+
+        .modal h3 {
+            color: #764ba2;
+            margin-top: 20px;
+            margin-bottom: 12px;
+            font-size: 1.3em;
+        }
+
+        .modal p {
+            line-height: 1.7;
+            color: #444;
+            margin-bottom: 12px;
+            font-size: 0.95em;
+        }
+
+        .modal ul {
+            margin: 12px 0 12px 25px;
+            line-height: 1.7;
+            font-size: 0.95em;
+            text-align: left;
+        }
+
+        body[dir="rtl"] .modal ul {
+            margin: 12px 25px 12px 0;
+            text-align: right;
+            list-style-position: inside;
+        }
+
+        .modal li {
+            margin-bottom: 8px;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+            padding: 16px;
+            border-radius: 10px;
+            margin: 16px 0;
+            border-left: 4px solid #667eea;
+        }
+
+        body[dir="rtl"] .highlight-box {
+            border-left: none;
+            border-right: 4px solid #667eea;
+        }
+
+        .price-tag {
+            font-size: 1.6em;
+            font-weight: bold;
+            color: #667eea;
+            margin: 12px 0;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #333;
+            font-size: 0.95em;
+        }
+
+        body[dir="rtl"] .form-group label {
+            text-align: right;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.2s;
+            font-family: inherit;
+            -webkit-appearance: none;
+            appearance: none;
+            text-align: left;
+        }
+
+        body[dir="rtl"] .form-group input,
+        body[dir="rtl"] .form-group textarea {
+            text-align: right;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .form-group textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 14px 35px;
+            border-radius: 25px;
+            font-size: 1.05em;
+            cursor: pointer;
+            font-weight: bold;
+            width: 100%;
+            touch-action: manipulation;
+            transition: transform 0.1s;
+        }
+
+        .submit-btn:active {
+            transform: scale(0.98);
+        }
+
+        .website-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            margin: 8px 8px 8px 0;
+            font-weight: bold;
+            font-size: 0.95em;
+            touch-action: manipulation;
+            transition: transform 0.1s;
+        }
+
+        body[dir="rtl"] .website-btn {
+            margin: 8px 0 8px 8px;
+        }
+
+        .website-btn:active {
+            transform: scale(0.98);
+        }
+
+        .ai-chat-section {
+            background: #f8f9fa;
+            padding: 18px;
+            border-radius: 10px;
+            margin: 18px 0;
+            border: 2px solid #e0e0e0;
+        }
+
+        .ai-chat-section h3 {
+            color: #764ba2;
+            margin-bottom: 12px;
+            font-size: 1.1em;
+        }
+
+        .ai-chat-section p {
+            font-size: 0.9em;
+        }
+
+        body[dir="rtl"] .ai-chat-section h3,
+        body[dir="rtl"] .ai-chat-section p {
+            text-align: right;
+        }
+
+        .ai-chat-buttons {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-top: 12px;
+        }
+
+        .ai-chat-btn {
+            display: inline-block;
+            padding: 10px 18px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.9em;
+            border: 2px solid;
+            touch-action: manipulation;
+            transition: transform 0.1s;
+        }
+
+        .ai-chat-btn:active {
+            transform: scale(0.98);
+        }
+
+        .chatgpt-btn {
+            background: #10a37f;
+            color: white;
+            border-color: #10a37f;
+        }
+
+        .gemini-btn {
+            background: #4285f4;
+            color: white;
+            border-color: #4285f4;
+        }
+
+        .genspark-btn {
+            background: #667eea;
+            color: white;
+            border-color: #667eea;
+        }
+
+        .footer {
+            text-align: center;
+            color: white;
+            margin-top: 30px;
+            padding: 18px;
+            opacity: 0.9;
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            .header {
+                padding-top: 45px;
+            }
+
+            .header h1 {
+                font-size: 1.6em;
+            }
+
+            .header p {
+                font-size: 0.9em;
+            }
+
+            .button-grid {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+
+            .modal-content {
+                margin: 10px auto;
+                padding: 25px 18px;
+                max-width: 95%;
+            }
+
+            .lang-switcher {
+                position: static;
+                display: inline-block;
+                margin-bottom: 15px;
+            }
+
+            .ai-chat-buttons {
+                flex-direction: column;
+            }
+
+            .ai-chat-btn {
+                text-align: center;
+                width: 100%;
+            }
+
+            .website-btn {
+                display: block;
+                text-align: center;
+                margin: 8px 0;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .header h1 {
+                font-size: 1.4em;
+            }
+
+            .button-icon {
+                font-size: 2.2em;
+            }
+
+            .button-title {
+                font-size: 1.1em;
+            }
+
+            .modal h2 {
+                font-size: 1.4em;
+            }
+
+            .modal h3 {
+                font-size: 1.2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="lang-switcher" ontouchstart="" onclick="toggleLanguage()">EN / עב</div>
+            <h1 id="mainTitle">Dr. Roni Sapir, PhD</h1>
+            <p id="mainSubtitle">Traditional Chinese Medicine • Acupuncture • BaZi Fortune Telling • Wellness Retreats</p>
+        </div>
+
+        <div class="button-grid">
+            <button class="info-button" ontouchstart="" onclick="openModal('sriLanka')">
+                <span class="button-icon">🏝️</span>
+                <div class="button-title" id="btn1Title">Sri Lanka Wellness Retreat</div>
+                <div class="button-subtitle" id="btn1Subtitle">January 14-24, 2026</div>
+            </button>
+
+            <button class="info-button" ontouchstart="" onclick="openModal('flights')">
+                <span class="button-icon">✈️</span>
+                <div class="button-title" id="btn2Title">Flight & Travel Info</div>
+                <div class="button-subtitle" id="btn2Subtitle">How to get there</div>
+            </button>
+
+            <button class="info-button" ontouchstart="" onclick="openModal('pricing')">
+                <span class="button-icon">💎</span>
+                <div class="button-title" id="btn3Title">Pricing & Packages</div>
+                <div class="button-subtitle" id="btn3Subtitle">View pricing options</div>
+            </button>
+
+            <button class="info-button" ontouchstart="" onclick="openModal('accommodation')">
+                <span class="button-icon">🏡</span>
+                <div class="button-title" id="btn4Title">Accommodation & Included</div>
+                <div class="button-subtitle" id="btn4Subtitle">What's included</div>
+            </button>
+
+            <button class="info-button" ontouchstart="" onclick="openModal('booking')">
+                <span class="button-icon">📞</span>
+                <div class="button-title" id="btn5Title">Book Free Consultation</div>
+                <div class="button-subtitle" id="btn5Subtitle">Talk to Dr. Roni</div>
+            </button>
+
+            <button class="info-button" ontouchstart="" onclick="window.open('https://www.facebook.com/share/1QKf4GREKa/', '_blank')">
+                <span class="button-icon">📘</span>
+                <div class="button-title" id="btn6Title">Visit Facebook Page</div>
+                <div class="button-subtitle" id="btn6Subtitle">Join our community</div>
+            </button>
+
+            <button class="info-button" ontouchstart="" onclick="openModal('wellness')">
+                <span class="button-icon">🌿</span>
+                <div class="button-title" id="btn7Title">General Wellness Info</div>
+                <div class="button-subtitle" id="btn7Subtitle">TCM & Holistic Health</div>
+            </button>
+
+            <button class="info-button" ontouchstart="" onclick="openModal('acupuncture')">
+                <span class="button-icon">💉</span>
+                <div class="button-title" id="btn8Title">Acupuncture Services</div>
+                <div class="button-subtitle" id="btn8Subtitle">In-person treatments</div>
+            </button>
+        </div>
+
+        <div class="footer">
+            <p id="footerText">© 2025 Dr. Roni Sapir • Contact: 054-4634923 • Jaffa & Maoz Aviv, Israel</p>
+        </div>
+    </div>
+
+    <!-- Modals -->
+    <div id="sriLankaModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" ontouchstart="" onclick="closeModal('sriLanka')">&times;</span>
+            <div id="sriLankaContent"></div>
+        </div>
+    </div>
+
+    <div id="flightsModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" ontouchstart="" onclick="closeModal('flights')">&times;</span>
+            <div id="flightsContent"></div>
+        </div>
+    </div>
+
+    <div id="pricingModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" ontouchstart="" onclick="closeModal('pricing')">&times;</span>
+            <div id="pricingContent"></div>
+        </div>
+    </div>
+
+    <div id="accommodationModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" ontouchstart="" onclick="closeModal('accommodation')">&times;</span>
+            <div id="accommodationContent"></div>
+        </div>
+    </div>
+
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" ontouchstart="" onclick="closeModal('booking')">&times;</span>
+            <div id="bookingContent"></div>
+        </div>
+    </div>
+
+    <div id="wellnessModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" ontouchstart="" onclick="closeModal('wellness')">&times;</span>
+            <div id="wellnessContent"></div>
+        </div>
+    </div>
+
+    <div id="acupunctureModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" ontouchstart="" onclick="closeModal('acupuncture')">&times;</span>
+            <div id="acupunctureContent"></div>
+        </div>
+    </div>
+
+    <script>
+        'use strict';
+        
+        let currentLanguage = 'en';
+        let activeModal = null;
+
+        const translations = {
+            en: {
+                mainTitle: "Dr. Roni Sapir, PhD",
+                mainSubtitle: "Traditional Chinese Medicine • Acupuncture • BaZi Fortune Telling • Wellness Retreats",
+                btn1Title: "Sri Lanka Wellness Retreat",
+                btn1Subtitle: "January 14-24, 2026",
+                btn2Title: "Flight & Travel Info",
+                btn2Subtitle: "How to get there",
+                btn3Title: "Pricing & Packages",
+                btn3Subtitle: "View pricing options",
+                btn4Title: "Accommodation & Included",
+                btn4Subtitle: "What's included",
+                btn5Title: "Book Free Consultation",
+                btn5Subtitle: "Talk to Dr. Roni",
+                btn6Title: "Visit Facebook Page",
+                btn6Subtitle: "Join our community",
+                btn7Title: "General Wellness Info",
+                btn7Subtitle: "TCM & Holistic Health",
+                btn8Title: "Acupuncture Services",
+                btn8Subtitle: "In-person treatments",
+                footerText: "© 2025 Dr. Roni Sapir • Contact: 054-4634923 • Jaffa & Maoz Aviv, Israel"
+            },
+            he: {
+                mainTitle: "ד״ר רוני ספיר, PhD",
+                mainSubtitle: "רפואה סינית מסורתית • דיקור סיני • פורצ׳ן טלינג BaZi • נופש בריאות",
+                btn1Title: "נופש בריאות בסרי לנקה",
+                btn1Subtitle: "14-24 בינואר 2026",
+                btn2Title: "מידע טיסות ונסיעות",
+                btn2Subtitle: "איך להגיע",
+                btn3Title: "מחירים וחבילות",
+                btn3Subtitle: "צפו באפשרויות המחיר",
+                btn4Title: "לינה ומה כלול",
+                btn4Subtitle: "מה כולל המחיר",
+                btn5Title: "הזמן ייעוץ חינם",
+                btn5Subtitle: "דבר עם ד״ר רוני",
+                btn6Title: "בקר בעמוד הפייסבוק",
+                btn6Subtitle: "הצטרף לקהילה שלנו",
+                btn7Title: "מידע כללי על בריאות",
+                btn7Subtitle: "רפואה סינית ובריאות הוליסטית",
+                btn8Title: "שירותי דיקור סיני",
+                btn8Subtitle: "טיפולים במרפאה",
+                footerText: "© 2025 ד״ר רוני ספיר • ליצירת קשר: 054-4634923 • יפו ומעוז אביב, ישראל"
+            }
+        };
+
+        const modalContent = {
+            en: {
+                sriLanka: '<h2>🏝️ Sri Lanka Wellness Retreat 2026</h2><div class="highlight-box"><p><strong>Join us for a transformative 10-day journey</strong> in the heart of Sri Lanka\'s stunning mountains and tea plantations!</p></div><h3>Retreat Details</h3><ul><li><strong>Dates:</strong> January 14-24, 2026 (10 days)</li><li><strong>Location:</strong> Welikande Estate, Sri Lanka (near Knuckles Mountain Range)</li><li><strong>Led by:</strong> Dr. Roni Sapir, PhD - Expert in TCM & Acupuncture</li></ul><h3>Daily Program Includes</h3><ul><li>Morning yoga and meditation sessions</li><li>Traditional Chinese Medicine lectures</li><li>Individual acupuncture treatments</li><li>Healthy organic meals (breakfast, lunch, dinner)</li><li>Cultural activities and local excursions</li><li>Free time to explore the beautiful surroundings</li></ul><p><strong>Want to see the full schedule, daily activities, and detailed information?</strong></p><a href="https://hkoovppg.gensparkspace.com/" target="_blank" class="website-btn">📱 Visit Our Retreat Website</a><a href="https://www.welikandeyogaretreats.com/" target="_blank" class="website-btn">🏡 About Welikande Estate</a>',
+                flights: '<h2>✈️ Flight & Travel Information</h2><h3>Flying from Israel</h3><ul><li><strong>Departure:</strong> Ben Gurion Airport, Tel Aviv</li><li><strong>Destination:</strong> Bandaranaike International Airport, Colombo</li><li><strong>Flight Duration:</strong> Approximately 9-10 hours (including one stop)</li><li><strong>Recommended Airlines:</strong> Turkish Airlines, Emirates, Qatar Airways</li></ul><h3>Airport Transfer to Retreat</h3><p>We provide comfortable ground transportation from Colombo Airport to Welikande Estate (approximately 4-hour scenic drive through tea plantations and mountain landscapes).</p><div class="highlight-box"><p><strong>✓ Airport pickup and drop-off included in your package!</strong></p></div><h3>Visa Requirements</h3><p>Israeli citizens require a tourist visa for Sri Lanka. We\'ll provide detailed instructions and assistance with the online visa application process after booking.</p>',
+                pricing: '<h2>💎 Pricing & Packages</h2><div class="highlight-box"><div class="price-tag">$2,150 USD</div></div><div class="highlight-box"><div class="price-tag">$2,500 USD</div></div><h3>Package Includes</h3><ul><li>10 nights accommodation at Welikande Estate</li><li>All meals (breakfast, lunch, dinner) - organic and vegetarian</li><li>Daily yoga and meditation sessions</li><li>Individual acupuncture treatments</li><li>TCM lectures and workshops</li><li>Airport transfers (Colombo ↔ Welikande)</li><li>Cultural excursions and activities</li><li>All retreat materials and equipment</li></ul><h3>Not Included</h3><ul><li>International flights to/from Sri Lanka</li><li>Visa fees (approximately $35 USD)</li><li>Personal expenses and souvenirs</li><li>Travel insurance (highly recommended)</li></ul><div class="highlight-box"><p><strong>Book Now - Limited Group Size Available!</strong></p><a href="https://www.welikandeyogaretreats.com/contact" target="_blank" class="website-btn">📝 Register for Sri Lanka Retreat</a></div><p>Questions? Contact Dr. Roni Sapir at <strong>054-4634923</strong> (WhatsApp)</p>',
+                accommodation: '<h2>🏡 Accommodation & What\'s Included</h2><h3>About Welikande Estate</h3><p>Nestled in the scenic Knuckles Mountain Range, Welikande Estate is a peaceful sanctuary surrounded by tea plantations, lush forests, and mountain views. The estate offers comfortable accommodations with modern amenities while maintaining a connection to nature.</p><h3>Room Options</h3><ul><li>Private rooms with en-suite bathrooms</li><li>Shared rooms available (reduced rate - inquire)</li><li>Clean, comfortable bedding and towels provided</li><li>Mountain or garden views</li></ul><h3>Estate Facilities</h3><ul><li>Yoga and meditation pavilion</li><li>Treatment rooms for acupuncture</li><li>Dining hall with organic cuisine</li><li>Garden walking paths</li><li>Common relaxation areas</li><li>Library with wellness resources</li></ul><h3>Meals & Nutrition</h3><p>All meals are prepared with organic, locally-sourced ingredients. Our vegetarian menu is designed to support your wellness journey, incorporating TCM nutritional principles.</p><div class="highlight-box"><p><strong>Everything you need for a complete wellness experience is included!</strong></p></div>',
+                booking: '<h2>📞 Book Your Free Consultation</h2><p>Interested in joining the Sri Lanka retreat? Have questions about treatments or wellness programs? Let\'s talk!</p><div class="ai-chat-section"><h3>💬 Or Explore More First</h3><p>Not ready to book yet? Chat with AI assistants to learn more about wellness retreats, TCM, and holistic health:</p><div class="ai-chat-buttons"><a href="https://chat.openai.com/" target="_blank" class="ai-chat-btn chatgpt-btn">🤖 ChatGPT</a><a href="https://gemini.google.com/" target="_blank" class="ai-chat-btn gemini-btn">✨ Gemini</a><a href="https://www.genspark.ai/" target="_blank" class="ai-chat-btn genspark-btn">⚡ Genspark</a></div></div><form id="bookingForm" onsubmit="handleBookingSubmit(event);return false;"><div class="form-group"><label for="name">Full Name *</label><input type="text" id="name" name="name" required></div><div class="form-group"><label for="phone">Phone Number (WhatsApp) *</label><input type="tel" id="phone" name="phone" required></div><div class="form-group"><label for="email">Email Address *</label><input type="email" id="email" name="email" required></div><div class="form-group"><label for="message">Your Message / Questions</label><textarea id="message" name="message" placeholder="Tell us what you\'re interested in..."></textarea></div><button type="submit" class="submit-btn">📱 Send via WhatsApp</button></form>',
+                wellness: '<h2>🌿 General Wellness & TCM Information</h2><h3>What is Traditional Chinese Medicine?</h3><p>Traditional Chinese Medicine (TCM) is an ancient healing system that has been practiced for over 2,500 years. It views the body as an interconnected system where physical, mental, and spiritual health are interrelated.</p><h3>Core TCM Principles</h3><ul><li><strong>Qi (Life Energy):</strong> The vital energy that flows through all living things</li><li><strong>Yin & Yang:</strong> The balance of opposing forces in the body</li><li><strong>Five Elements:</strong> Wood, Fire, Earth, Metal, Water - each governing different organs and emotions</li><li><strong>Meridians:</strong> Energy pathways through which Qi flows</li></ul><h3>Dr. Roni\'s Holistic Approach</h3><p>Dr. Roni Sapir combines traditional TCM wisdom with modern understanding of health. His treatments include acupuncture, herbal recommendations, dietary guidance, and lifestyle coaching tailored to each individual\'s unique constitution.</p><div class="highlight-box"><p><strong>Want to learn more?</strong> Visit our comprehensive wellness retreat website for articles, videos, and resources.</p><a href="https://hkoovppg.gensparkspace.com/" target="_blank" class="website-btn">📚 Visit Retreat Website</a></div>',
+                acupuncture: '<h2>💉 Acupuncture Services in Israel</h2><p>Dr. Roni Sapir offers professional acupuncture treatments at his clinics in Israel for those who cannot join the retreat or want ongoing care.</p><h3>Clinic Locations</h3><ul><li><strong>Jaffa Clinic:</strong> Central location, easy access by public transport</li><li><strong>Maoz Aviv Clinic:</strong> Quiet, peaceful setting</li></ul><h3>Conditions Treated</h3><ul><li>Chronic pain (back, neck, joints)</li><li>Stress and anxiety</li><li>Digestive issues</li><li>Insomnia and sleep disorders</li><li>Headaches and migraines</li><li>Hormonal imbalances</li><li>Immune system support</li><li>Sports injuries and recovery</li></ul><h3>Treatment Sessions</h3><p>Initial consultation includes a comprehensive TCM diagnosis, followed by a customized treatment plan. Each acupuncture session lasts 45-60 minutes.</p><form id="acupunctureForm" onsubmit="handleAcupunctureSubmit(event);return false;"><div class="form-group"><label for="acupName">Full Name *</label><input type="text" id="acupName" name="acupName" required></div><div class="form-group"><label for="acupPhone">Phone Number *</label><input type="tel" id="acupPhone" name="acupPhone" required></div><div class="form-group"><label for="acupCondition">What would you like to address?</label><textarea id="acupCondition" name="acupCondition" placeholder="Describe your condition or health concerns..."></textarea></div><button type="submit" class="submit-btn">📱 Book Appointment via WhatsApp</button></form>'
+            },
+            he: {
+                sriLanka: '<h2>🏝️ נופש בריאות בסרי לנקה 2026</h2><div class="highlight-box"><p><strong>הצטרפו אלינו למסע מרומם של 10 ימים</strong> בלב ההרים והמטעים המרהיבים של סרי לנקה!</p></div><h3>פרטי הנופש</h3><ul><li><strong>תאריכים:</strong> 14-24 בינואר 2026 (10 ימים)</li><li><strong>מיקום:</strong> אחוזת Welikande, סרי לנקה (ליד רכס הרי Knuckles)</li><li><strong>מנחה:</strong> ד"ר רוני ספיר, PhD - מומחה לרפואה סינית ודיקור</li></ul><h3>התוכנית היומית כוללת</h3><ul><li>שיעורי יוגה ומדיטציה בבוקר</li><li>הרצאות ברפואה סינית מסורתית</li><li>טיפולי דיקור אישיים</li><li>ארוחות אורגניות בריאות (ארוחת בוקר, צהריים וערב)</li><li>פעילויות תרבותיות וטיולים מקומיים</li><li>זמן פנוי לחקור את הסביבה היפה</li></ul><p><strong>רוצים לראות את לוח הזמנים המלא?</strong></p><a href="https://hkoovppg.gensparkspace.com/" target="_blank" class="website-btn">📱 בקרו באתר הנופש</a><a href="https://www.welikandeyogaretreats.com/" target="_blank" class="website-btn">🏡 אודות אחוזת Welikande</a>',
+                flights: '<h2>✈️ מידע טיסות ונסיעות</h2><h3>טיסה מישראל</h3><ul><li><strong>המראה:</strong> נמל התעופה בן גוריון, תל אביב</li><li><strong>יעד:</strong> נמל התעופה הבינלאומי Bandaranaike, קולומבו</li><li><strong>משך הטיסה:</strong> כ-9-10 שעות (כולל עצירה אחת)</li><li><strong>חברות תעופה מומלצות:</strong> Turkish Airlines, Emirates, Qatar Airways</li></ul><h3>העברה מהשדה לנופש</h3><p>אנו מספקים הסעה נוחה מנמל התעופה קולומבו לאחוזת Welikande (נסיעה נופית של כ-4 שעות דרך מטעי תה ונופי הרים).</p><div class="highlight-box"><p><strong>✓ איסוף והורדה בשדה כלולים!</strong></p></div><h3>דרישות ויזה</h3><p>אזרחים ישראלים זקוקים לויזת תייר לסרי לנקה. נספק הוראות מפורטות וסיוע בהגשת הבקשה.</p>',
+                pricing: '<h2>💎 מחירים וחבילות</h2><div class="highlight-box"><div class="price-tag">$2,150 דולר</div></div><div class="highlight-box"><div class="price-tag">$2,500 דולר</div></div><h3>החבילה כוללת</h3><ul><li>10 לילות לינה באחוזת Welikande</li><li>כל הארוחות - אורגני וצמחוני</li><li>יוגה ומדיטציה יומיים</li><li>טיפולי דיקור אישיים</li><li>הרצאות רפואה סינית</li><li>העברות משדה התעופה</li><li>טיולים ופעילויות תרבותיות</li><li>כל החומרים והציוד</li></ul><h3>לא כלול</h3><ul><li>טיסות בינלאומיות</li><li>אגרות ויזה (כ-35 דולר)</li><li>הוצאות אישיות</li><li>ביטוח נסיעות (מומלץ)</li></ul><div class="highlight-box"><p><strong>הזמינו עכשיו - קבוצה מוגבלת בלבד!</strong></p><a href="https://www.welikandeyogaretreats.com/contact" target="_blank" class="website-btn">📝 הרשמה לנופש בסרי לנקה</a></div><p>שאלות? צרו קשר עם ד״ר רוני ספיר: <strong>054-4634923</strong> (WhatsApp)</p>',
+                accommodation: '<h2>🏡 לינה ומה כלול</h2><h3>אודות אחוזת Welikande</h3><p>ממוקמת ברכס ההרים הציורי, אחוזת Welikande היא מקלט שליו המוקף במטעי תה ויערות עבותים.</p><h3>אפשרויות חדרים</h3><ul><li>חדרים פרטיים עם חדר רחצה</li><li>חדרים משותפים (תעריף מוזל)</li><li>מצעים ומגבות נקיים</li><li>נוף להרים או לגינה</li></ul><h3>מתקנים</h3><ul><li>ביתן יוגה ומדיטציה</li><li>חדרי טיפולים</li><li>אולם אוכל</li><li>שבילי גינה</li><li>אזורי מנוחה</li><li>ספרייה</li></ul><h3>ארוחות</h3><p>כל הארוחות מוכנות ממרכיבים אורגניים ממקור מקומי.</p><div class="highlight-box"><p><strong>כל מה שצריך כלול!</strong></p></div>',
+                booking: '<h2>📞 הזמינו ייעוץ חינם</h2><p>מעוניינים בנופש? יש שאלות? בואו נדבר!</p><div class="ai-chat-section"><h3>💬 או חקרו קודם</h3><p>שוחחו עם עוזרי AI:</p><div class="ai-chat-buttons"><a href="https://chat.openai.com/" target="_blank" class="ai-chat-btn chatgpt-btn">🤖 ChatGPT</a><a href="https://gemini.google.com/" target="_blank" class="ai-chat-btn gemini-btn">✨ Gemini</a><a href="https://www.genspark.ai/" target="_blank" class="ai-chat-btn genspark-btn">⚡ Genspark</a></div></div><form id="bookingFormHe" onsubmit="handleBookingSubmit(event);return false;"><div class="form-group"><label for="nameHe">שם מלא *</label><input type="text" id="nameHe" name="name" required></div><div class="form-group"><label for="phoneHe">מספר טלפון *</label><input type="tel" id="phoneHe" name="phone" required></div><div class="form-group"><label for="emailHe">אימייל *</label><input type="email" id="emailHe" name="email" required></div><div class="form-group"><label for="messageHe">הודעה / שאלות</label><textarea id="messageHe" name="message" placeholder="ספרו לנו..."></textarea></div><button type="submit" class="submit-btn">📱 שלח דרך WhatsApp</button></form>',
+                wellness: '<h2>🌿 מידע על בריאות ורפואה סינית</h2><h3>מהי רפואה סינית?</h3><p>מערכת ריפוי עתיקה בת 2,500+ שנה.</p><h3>עקרונות יסוד</h3><ul><li><strong>צ\'י:</strong> אנרגיית חיים</li><li><strong>יין ויאנג:</strong> איזון כוחות</li><li><strong>5 יסודות:</strong> עץ, אש, אדמה, מתכת, מים</li><li><strong>מרידיאנים:</strong> מסלולי אנרגיה</li></ul><h3>הגישה של ד"ר רוני</h3><p>שילוב חכמה מסורתית והבנה מודרנית.</p><div class="highlight-box"><p><strong>רוצים ללמוד עוד?</strong></p><a href="https://hkoovppg.gensparkspace.com/" target="_blank" class="website-btn">📚 באתר הנופש</a></div>',
+                acupuncture: '<h2>💉 דיקור סיני בישראל</h2><p>ד"ר רוני ספיר מציע טיפולי דיקור מקצועיים.</p><h3>מיקום</h3><ul><li><strong>יפו:</strong> מיקום מרכזי</li><li><strong>מעוז אביב:</strong> סביבה שקטה</li></ul><h3>מטפלים ב</h3><ul><li>כאבים כרוניים</li><li>לחץ וחרדה</li><li>בעיות עיכול</li><li>נדודי שינה</li><li>כאבי ראש</li><li>חוסר איזון הורמונלי</li><li>חיזוק חיסון</li><li>פציעות ספורט</li></ul><form id="acupunctureFormHe" onsubmit="handleAcupunctureSubmit(event);return false;"><div class="form-group"><label for="acupNameHe">שם מלא *</label><input type="text" id="acupNameHe" name="acupName" required></div><div class="form-group"><label for="acupPhoneHe">טלפון *</label><input type="tel" id="acupPhoneHe" name="acupPhone" required></div><div class="form-group"><label for="acupConditionHe">במה לטפל?</label><textarea id="acupConditionHe" name="acupCondition" placeholder="תארו..."></textarea></div><button type="submit" class="submit-btn">📱 קבעו תור</button></form>'
+            }
+        };
+
+        function toggleLanguage() {
+            currentLanguage = currentLanguage === 'en' ? 'he' : 'en';
+            document.body.dir = currentLanguage === 'he' ? 'rtl' : 'ltr';
+            
+            for (var key in translations[currentLanguage]) {
+                var element = document.getElementById(key);
+                if (element) {
+                    element.textContent = translations[currentLanguage][key];
+                }
+            }
+            
+            if (activeModal) {
+                updateModalContent(activeModal);
+            }
+        }
+
+        function updateModalContent(modalId) {
+            var contentDiv = document.getElementById(modalId + 'Content');
+            if (contentDiv && modalContent[currentLanguage][modalId]) {
+                contentDiv.innerHTML = modalContent[currentLanguage][modalId];
+            }
+        }
+
+        function openModal(modalId) {
+            var modal = document.getElementById(modalId + 'Modal');
+            if (modal) {
+                activeModal = modalId;
+                updateModalContent(modalId);
+                modal.style.display = 'block';
+                document.body.classList.add('modal-open');
+                
+                setTimeout(function() {
+                    modal.scrollTop = 0;
+                }, 50);
+            }
+        }
+
+        function closeModal(modalId) {
+            var modal = document.getElementById(modalId + 'Modal');
+            if (modal) {
+                modal.style.display = 'none';
+                document.body.classList.remove('modal-open');
+                activeModal = null;
+            }
+        }
+
+        window.onclick = function(event) {
+            if (event.target.classList.contains('modal')) {
+                event.target.style.display = 'none';
+                document.body.classList.remove('modal-open');
+                activeModal = null;
+            }
+        }
+
+        function handleBookingSubmit(event) {
+            event.preventDefault();
+            event.stopPropagation();
+            
+            var formId = currentLanguage === 'en' ? 'bookingForm' : 'bookingFormHe';
+            var form = document.getElementById(formId);
+            if (!form) return false;
+            
+            var name = form.querySelector('[name="name"]').value;
+            var phone = form.querySelector('[name="phone"]').value;
+            var email = form.querySelector('[name="email"]').value;
+            var message = form.querySelector('[name="message"]').value;
+            
+            var whatsappMessage = encodeURIComponent(
+                'Hi Dr. Roni! I\'m interested in booking a consultation.\n\n' +
+                'Name: ' + name + '\n' +
+                'Phone: ' + phone + '\n' +
+                'Email: ' + email + '\n' +
+                'Message: ' + message
+            );
+            
+            window.open('https://wa.me/9720544634923?text=' + whatsappMessage, '_blank');
+            return false;
+        }
+
+        function handleAcupunctureSubmit(event) {
+            event.preventDefault();
+            event.stopPropagation();
+            
+            var formId = currentLanguage === 'en' ? 'acupunctureForm' : 'acupunctureFormHe';
+            var form = document.getElementById(formId);
+            if (!form) return false;
+            
+            var name = form.querySelector('[name="acupName"]').value;
+            var phone = form.querySelector('[name="acupPhone"]').value;
+            var condition = form.querySelector('[name="acupCondition"]').value;
+            
+            var whatsappMessage = encodeURIComponent(
+                'Hi Dr. Roni! I\'d like to book an acupuncture appointment.\n\n' +
+                'Name: ' + name + '\n' +
+                'Phone: ' + phone + '\n' +
+                'Condition: ' + condition
+            );
+            
+            window.open('https://wa.me/9720544634923?text=' + whatsappMessage, '_blank');
+            return false;
+        }
+    </script>
+</body>
+</html>
